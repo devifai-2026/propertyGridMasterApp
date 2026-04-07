@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <title>PreLease Grid</title>
     <style>
       #root {
@@ -13,7 +14,7 @@
       body {
         margin: 0;
         padding: 0;
-        font-family: "Montserrat", "Montserrat", system-ui, -apple-system, sans-serif;
+        font-family: "Montserrat";
       }
       /* 
          If you have the .woff or .ttf files locally, 
@@ -25,6 +26,28 @@
         font-weight: 400;
         font-style: normal;
       } */
+
+      /* Display numeric input arrows (spin buttons) on hover */
+      input[type="number"]::-webkit-inner-spin-button,
+      input[type="number"]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+      }
+      
+      input[type="number"]:hover::-webkit-inner-spin-button,
+      input[type="number"]:hover::-webkit-outer-spin-button {
+        -webkit-appearance: inner-spin-button !important;
+        opacity: 1 !important;
+        cursor: pointer;
+      }
+      
+      input[type="number"] {
+        -moz-appearance: textfield;
+      }
+      
+      input[type="number"]:hover {
+        -moz-appearance: number-input;
+      }
     </style>
   </head>
   <body>
